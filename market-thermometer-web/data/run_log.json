@@ -1,0 +1,28 @@
+{
+  "run_at": "2026-11-23T18:58:11",
+  "generated_at": "2026-11-23T18:58:11",
+  "failed_sources": [],
+  "page": "/Users/leyteris/Workspace/WorkTest/market-thermometer/index.html",
+  "markets": {
+    "a_share": {
+      "temp": 28.4,
+      "fear": 78.6,
+      "date": "2026-11-23"
+    },
+    "bond_cn": {
+      "temp": 74.2,
+      "fear": 55.4,
+      "date": "2026-11-23"
+    },
+    "hk": {
+      "temp": 17.8,
+      "fear": 67.1,
+      "date": "2026-11-23"
+    },
+    "us": {
+      "temp": 2.9,
+      "fear": 99.2,
+      "date": "2026-11-20"
+    }
+  }
+}

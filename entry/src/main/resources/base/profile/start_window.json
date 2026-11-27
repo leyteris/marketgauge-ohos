@@ -1,0 +1,8 @@
+{
+  "startWindowType": "REQUIRED_SHOW",
+  "startWindowColorModeType": "FOLLOW_SYSTEM",
+  "startWindowAppIcon": "$media:splash_icon",
+  "startWindowBrandingImage": "$media:splash_branding",
+  "startWindowBackgroundColor": "$color:start_window_background",
+  "startWindowBackgroundImageFit": "Contain"
+}

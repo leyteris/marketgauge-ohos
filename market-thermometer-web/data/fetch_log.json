@@ -1,0 +1,54 @@
+{
+  "fetched_at": "2026-11-23T18:57:21",
+  "sources": {
+    "a_index": {
+      "ok": true,
+      "detail": 6036,
+      "note": "至 2026-11-23",
+      "source": "新浪财经 / akshare",
+      "url": "https://finance.sina.com.cn/"
+    },
+    "a_sentiment": {
+      "ok": true,
+      "detail": "2026-11-23",
+      "note": "上涨 4306.0 / 下跌 780.0",
+      "source": "乐咕乐股 / akshare",
+      "url": "https://legulegu.com/"
+    },
+    "qvix": {
+      "ok": true,
+      "detail": 1663,
+      "note": "至 2026-11-18",
+      "source": "上交所 300ETF 期权 QVIX / akshare",
+      "url": "https://www.sse.com.cn/"
+    },
+    "hk_index": {
+      "ok": true,
+      "detail": 1229,
+      "note": "至 2026-11-23",
+      "source": "Yahoo Finance ^HSI",
+      "url": "https://finance.yahoo.com/quote/%5EHSI/"
+    },
+    "us_index": {
+      "ok": true,
+      "detail": 1255,
+      "note": "至 2026-11-20",
+      "source": "Yahoo Finance ^GSPC",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+    },
+    "vix": {
+      "ok": true,
+      "detail": 9321,
+      "note": "至 2026-11-20",
+      "source": "CBOE 官方 VIX 历史",
+      "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+    },
+    "bond": {
+      "ok": true,
+      "detail": 736,
+      "note": "至 2026-11-23",
+      "source": "中国债券信息网 / akshare",
+      "url": "https://yield.chinabond.com.cn/"
+    }
+  }
+}

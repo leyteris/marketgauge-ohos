@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Market Gauge：A 股、债券、港股、美股、纳斯达克的温度与恐慌指数"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Market Gauge 日更看板"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Market Gauge"
+    },
+    {
+      "name": "WidgetCardAbility_desc",
+      "value": "桌面卡片：四市场温度与恐慌概览"
+    },
+    {
+      "name": "WidgetCardAbility_label",
+      "value": "Market Gauge"
+    },
+    {
+      "name": "WidgetCard_desc",
+      "value": "Market Gauge 桌面卡片"
+    },
+    {
+      "name": "internet_permission_reason",
+      "value": "用于拉取市场行情数据"
+    }
+  ]
+}

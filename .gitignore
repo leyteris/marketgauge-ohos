@@ -1,0 +1,41 @@
+# OS / editor
+.DS_Store
+**/.DS_Store
+.idea/
+**/.idea/
+.vscode/
+*.swp
+
+# HarmonyOS build/deps
+/node_modules
+**/node_modules
+/oh_modules
+**/oh_modules
+/local.properties
+/.hvigor
+**/.hvigor
+**/build
+*.hap
+*.app
+.cxx
+**/.cxx
+.clangd
+.clang-format
+.clang-tidy
+.appanalyzer
+**/.preview
+**/.test
+
+# Python (web reference project)
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+
+# Logs / temp
+*.log
+*.tmp
+*.temp

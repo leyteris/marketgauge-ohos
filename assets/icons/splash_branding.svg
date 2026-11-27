@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="128" viewBox="0 0 512 128">
+  <text x="256" y="58" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="600"
+        fill="#2e2a25">Market Gauge</text>
+  <text x="256" y="98" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif" font-size="18"
+        fill="#7a7367">Daily Temperature &amp; Fear Index</text>
+</svg>
